@@ -27,8 +27,12 @@ config/middleware.py
 config/settings.py
 config/urls.py
 config/wsgi.py
+docs/.nojekyll
+docs/assets/moneta-icon.png
 docs/audit-v0.3.0.md
 docs/import-queue.md
+docs/index.html
+docs/landing.css
 docs/manual/moneta-user-manual-en.html
 docs/manual/moneta-user-manual-en.pdf
 docs/manual/moneta-user-manual-es.html

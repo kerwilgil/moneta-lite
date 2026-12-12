@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moneta Lite · Tus finanzas personales, en tu propio equipo</title>
+  <meta name="description" content="Moneta Lite es un gestor de finanzas personales self-hosted: cuentas, gastos, facturas, tarjetas, suscripciones, reportes, cola de importaciones y servidor MCP. Código abierto (MIT).">
+  <meta property="og:title" content="Moneta Lite · Tus finanzas personales, en tu propio equipo">
+  <meta property="og:description" content="Cuentas, movimientos, tarjetas y reportes en tu disco, sin cuenta en la nube. La IA puede proponer borradores; cada movimiento real lo apruebas tú.">
+  <meta property="og:image" content="https://kerwilgil.github.io/moneta-lite/screenshots/dashboard-dark.jpg">
+  <meta name="theme-color" content="#070b12">
+  <link rel="icon" href="assets/moneta-icon.png">
+  <link rel="stylesheet" href="landing.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#">
+        <img src="assets/moneta-icon.png" alt="" width="28" height="28">
+        <span>Moneta <em>Lite</em></span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="#recorrido">Producto</a>
+        <a href="#aprobacion">IA y MCP</a>
+        <a href="#empezar">Empezar</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+      <div class="top-actions">
+        <a class="pill" href="https://github.com/kerwilgil/moneta-lite">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+        <a class="btn primary sm" href="#empezar">Empezar <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="wrap hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Código abierto · MIT · versión 0.3.1</p>
+        <h1>Tus finanzas, en tu disco. <span>La IA propone, tú apruebas.</span></h1>
+        <p class="lede">Moneta Lite lleva tus cuentas, gastos, facturas, tarjetas y suscripciones en tu propio equipo. Funciona sin conexión, sin cuenta en la nube y sin clave de API, y los agentes de IA solo pueden dejarte borradores para revisar.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/kerwilgil/moneta-lite/archive/refs/tags/v0.3.1.zip">Descargar la versión 0.3.1 <span aria-hidden="true">→</span></a>
+          <a class="btn" href="#empezar">Cómo instalarlo</a>
+        </div>
+        <div class="alt">
+          <span>¿Prefieres clonarlo?</span>
+          <a class="pill" href="https://github.com/kerwilgil/moneta-lite">Ver el código <span class="mono">kerwilgil/moneta-lite</span></a>
+        </div>
+        <p class="meta mono">Windows, macOS, Linux o NAS <span aria-hidden="true">/</span> Python 3.12 a 3.14 <span aria-hidden="true">/</span> SQLite o PostgreSQL</p>
+      </div>
+
+      <div class="wrap">
+        <figure class="window hero-shot">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">127.0.0.1 · Panel financiero</span></div>
+          <img src="screenshots/dashboard-dark.jpg" width="1470" height="760" alt="Panel financiero de Moneta Lite en tema oscuro con balance total, ingresos del mes, deuda registrada, cuentas y tendencia de flujo">
+        </figure>
+        <ul class="facts" aria-label="Moneta Lite en cifras">
+          <li><strong class="num">15</strong><span>herramientas MCP</span></li>
+          <li><strong class="num">0</strong><span>herramientas que aprueban movimientos</span></li>
+          <li><strong class="num">2</strong><span>idiomas, español e inglés</span></li>
+          <li><strong class="num">2</strong><span>bases de datos, SQLite y PostgreSQL</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="que-hace">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>01</span>Qué hace</p>
+          <h2 id="que-hace">Todo tu dinero en un solo lugar, y ese lugar es tuyo</h2>
+          <p class="sub">Un núcleo financiero determinista: los saldos nunca dependen de una IA.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <h3>Lleva tus cuentas <span>Del efectivo al préstamo.</span></h3>
+            <ul>
+              <li>Efectivo, banco, ahorro, inversión, tarjetas, préstamos y capital</li>
+              <li>Ingresos, gastos, transferencias, pagos de tarjeta y cobros</li>
+              <li>Facturas emitidas y recibidas, con estados y vencimientos</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Controla tus tarjetas <span>Sin sorpresas al cierre.</span></h3>
+            <ul>
+              <li>Límite, saldo, disponible y porcentaje de uso</li>
+              <li>Pago mínimo, pago de contado, fecha de corte y de pago</li>
+              <li>Suscripciones y seguros privados de vida, salud e ingreso</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Entiende a dónde va <span>Reportes que se leen solos.</span></h3>
+            <ul>
+              <li>Activos, pasivos y capital neto</li>
+              <li>Flujo del mes y presupuesto por categoría</li>
+              <li>Exportación CSV de movimientos y facturas</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="recorrido" aria-labelledby="recorrido-t">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>02</span>Recorrido</p>
+          <h2 id="recorrido-t">Las pantallas que vas a usar</h2>
+          <p class="sub">Tema claro, oscuro o automático. Las capturas usan datos de demostración ficticios.</p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Pantallas de Moneta Lite">
+          <button role="tab" id="t-mov" aria-controls="p-mov" aria-selected="true">Movimientos</button>
+          <button role="tab" id="t-imp" aria-controls="p-imp" aria-selected="false" tabindex="-1">Importaciones</button>
+          <button role="tab" id="t-tar" aria-controls="p-tar" aria-selected="false" tabindex="-1">Tarjetas</button>
+          <button role="tab" id="t-rep" aria-controls="p-rep" aria-selected="false" tabindex="-1">Reportes</button>
+          <button role="tab" id="t-mcp" aria-controls="p-mcp" aria-selected="false" tabindex="-1">Integraciones</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-mov" aria-labelledby="t-mov">
+          <div class="panel-copy">
+            <h3>El registro diario de tu dinero</h3>
+            <p>Ingresos, gastos, pagos y cobros con sus totales a la vista.</p>
+            <ul class="checks">
+              <li>Filtros por tipo, estado, cuenta, categoría y fechas</li>
+              <li>Ingresos, gastos, pagos de tarjeta y flujo neto arriba</li>
+              <li>Categorías propias y exportación CSV</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Movimientos</span></div>
+            <img src="screenshots/transactions.jpg" width="1470" height="760" loading="lazy" alt="Lista de movimientos con resumen de ingresos, gastos, pagos de tarjeta y flujo neto, y filtros">
+          </figure>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-imp" aria-labelledby="t-imp">
+          <div class="panel-copy">
+            <h3>Lo que llega de fuera, espera tu visto bueno</h3>
+            <p>Cada propuesta entra como borrador pendiente.</p>
+            <ul class="checks">
+              <li>Edita, aprueba o rechaza cada borrador</li>
+              <li>Pestañas de pendientes, aprobados, rechazados, duplicados y con error</li>
+              <li>Comercio, monto, moneda, origen, categoría y confianza</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Cola de importaciones</span></div>
+            <img src="screenshots/import-queue.jpg" width="1470" height="760" loading="lazy" alt="Cola de importaciones con cinco borradores pendientes y botones para editar, aprobar o rechazar">
+          </figure>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-tar" aria-labelledby="t-tar">
+          <div class="panel-copy">
+            <h3>Cada tarjeta, con sus números claros</h3>
+            <p>Sabes cuánto debes y cuánto te queda antes de usarla.</p>
+            <ul class="checks">
+              <li>Límite global, saldo, disponible y uso en porcentaje</li>
+              <li>Tasa anual y mensual, interés y pago mínimo</li>
+              <li>Pago de contado, día de corte y vencimiento</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Tarjetas de crédito</span></div>
+            <img src="screenshots/credit-cards.jpg" width="1470" height="760" loading="lazy" alt="Tarjeta de crédito con límite, saldo, disponible, pago mínimo y cargos mensuales">
+          </figure>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-rep" aria-labelledby="t-rep">
+          <div class="panel-copy">
+            <h3>Tu foto financiera del mes</h3>
+            <p>Lo que tienes, lo que debes y hacia dónde va el flujo.</p>
+            <ul class="checks">
+              <li>Activos, pasivos y capital neto</li>
+              <li>Ingresos, gastos, pagos de tarjeta y flujo neto</li>
+              <li>Presupuesto por categoría con su límite mensual</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Reportes</span></div>
+            <img src="screenshots/reports.jpg" width="1470" height="760" loading="lazy" alt="Reportes con activos, pasivos, capital neto y flujo del mes">
+          </figure>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-mcp" aria-labelledby="t-mcp">
+          <div class="panel-copy">
+            <h3>Un token para cada agente</h3>
+            <p>Decides qué puede leer y si puede dejar borradores.</p>
+            <ul class="checks">
+              <li>Permiso de lectura y, aparte, de borradores</li>
+              <li>El token se muestra una sola vez</li>
+              <li>Deshabilita, regenera o revoca cuando quieras</li>
+            </ul>
+          </div>
+          <figure class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">Integraciones · Moneta MCP</span></div>
+            <img src="screenshots/mcp-settings.jpg" width="1470" height="760" loading="lazy" alt="Pantalla de integraciones para generar tokens MCP con permisos de lectura y borradores">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="aprobacion" aria-labelledby="aprobacion-t">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>03</span>IA y MCP</p>
+          <h2 id="aprobacion-t">La IA te ahorra el tecleo. La última palabra es tuya.</h2>
+          <p class="sub">La cola de importaciones es el único camino por el que un movimiento de fuera llega a tus saldos.</p>
+        </header>
+
+        <ol class="flow" aria-label="Camino de un movimiento externo">
+          <li><span class="mono">01</span>Fuente externa</li>
+          <li><span class="mono">02</span>Agente de IA</li>
+          <li><span class="mono">03</span>Moneta MCP</li>
+          <li><span class="mono">04</span>Cola de importaciones</li>
+          <li><span class="mono">05</span>Deduplicación</li>
+          <li class="you"><span class="mono">06</span>Tu revisión</li>
+          <li><span class="mono">07</span>Aprobación</li>
+          <li class="core"><span class="mono">08</span>Tus saldos</li>
+        </ol>
+
+        <div class="private-grid">
+          <ul class="checks big">
+            <li>Duplicados detectados por identificador externo y por la huella del contenido: comercio, descripción, importe, moneda, fecha y signo.</li>
+            <li>La aprobación es atómica: si algo falla, no se toca ningún saldo.</li>
+            <li>Servidor MCP con protocolo 2026-07-28, por stdio o Streamable HTTP. El usuario siempre sale del token.</li>
+            <li>Tokens guardados como HMAC-SHA256, límite de llamadas y registro de auditoría con secretos ocultos.</li>
+            <li>Sin IA configurada, Moneta funciona igual. La IA viene deshabilitada por defecto.</li>
+          </ul>
+          <table class="scopes">
+            <caption>Qué puede hacer un agente</caption>
+            <thead><tr><th scope="col">Permiso</th><th scope="col">Alcance</th></tr></thead>
+            <tbody>
+              <tr><td><code>read</code></td><td>10 herramientas: resumen, cuentas, movimientos, gastos por categoría, ingresos, tarjetas, suscripciones y vencimientos</td></tr>
+              <tr><td><code>draft</code></td><td>5 herramientas: crear lotes y borradores, editarlos, listarlos y rechazarlos</td></tr>
+              <tr class="no"><td>Aprobar</td><td>No existe. Solo tú, desde la interfaz.</td></tr>
+              <tr class="no"><td>Borrar o mover saldos</td><td>No existe.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="empezar" aria-labelledby="empezar-t">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker"><span>04</span>Cómo empezar</p>
+          <h2 id="empezar-t">Instálalo y registra tu primera cuenta</h2>
+          <p class="sub">SQLite viene listo: no hace falta instalar ninguna base de datos.</p>
+        </header>
+        <div class="start-grid">
+          <ol class="steps">
+            <li><p class="mono">Paso 01</p><h3>Descarga y prepara</h3><p>Descomprime la versión 0.3.1, crea el entorno de Python e instala las dependencias.</p></li>
+            <li><p class="mono">Paso 02</p><h3>Crea tu usuario</h3><p>Copia <code>.env.example</code> como <code>.env</code>, aplica las migraciones y crea tu superusuario.</p></li>
+            <li><p class="mono">Paso 03</p><h3>Abre tu panel</h3><p>Entra en <code>http://127.0.0.1:8000</code>, crea tus cuentas y registra movimientos.</p></li>
+          </ol>
+          <div class="options">
+            <article class="option featured" id="windows">
+              <p class="tag">Windows</p>
+              <h3>PowerShell</h3>
+<pre><code>python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+copy .env.example .env
+$env:DJANGO_DEBUG = "1"
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver 127.0.0.1:8000</code></pre>
+              <p>Después puedes arrancarlo y detenerlo con <code>start.bat</code> y <code>stop.bat</code>.</p>
+            </article>
+            <article class="option">
+              <p class="tag">macOS · Linux · NAS</p>
+              <h3>Terminal</h3>
+<pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+export DJANGO_DEBUG=1
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver 127.0.0.1:8000</code></pre>
+              <p><code>DJANGO_DEBUG=1</code> es solo para probar en tu equipo. Para otra PC o un NAS, usa un proxy con HTTPS o una VPN.</p>
+              <a class="link" href="https://github.com/kerwilgil/moneta-lite/blob/main/INSTALL.md">Guía de instalación completa <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq" aria-labelledby="faq-t">
+      <div class="wrap faq-grid">
+        <div>
+          <header class="head">
+            <p class="kicker"><span>05</span>Preguntas</p>
+            <h2 id="faq-t">Preguntas frecuentes</h2>
+            <p class="sub">¿Falta algo? Pregúntalo en <a href="https://github.com/kerwilgil/moneta-lite/issues">GitHub</a>.</p>
+          </header>
+          <table class="compare">
+            <caption>Lite y Pro</caption>
+            <thead><tr><th scope="col">Módulo</th><th scope="col">Lite</th><th scope="col">Pro</th></tr></thead>
+            <tbody>
+              <tr><td>Cuentas, movimientos, facturas y tarjetas</td><td class="yes">Sí</td><td class="yes">Sí</td></tr>
+              <tr><td>Reportes, presupuesto y CSV básico</td><td class="yes">Sí</td><td class="yes">Sí</td></tr>
+              <tr><td>Cola de importaciones y MCP</td><td class="yes">Sí</td><td class="yes">Sí</td></tr>
+              <tr><td>Pagos recurrentes automáticos</td><td>No</td><td class="yes">Sí</td></tr>
+              <tr><td>Libro contable e ingreso neto</td><td>No</td><td class="yes">Sí</td></tr>
+              <tr><td>Exportaciones avanzadas</td><td>No</td><td class="yes">Sí</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="faq">
+          <details><summary>¿Moneta Lite es gratis?</summary><p>Sí. Es código abierto bajo licencia MIT: puedes usarlo, modificarlo y redistribuirlo conservando el aviso de copyright y la licencia.</p></details>
+          <details><summary>¿Necesito internet, una cuenta o una clave de IA?</summary><p>No. Moneta corre en tu equipo, guarda los datos en tu disco y funciona sin conexión, sin cuenta en la nube y sin clave de API. La interfaz carga Bootstrap y Chart.js desde un CDN.</p></details>
+          <details><summary>¿Un agente de IA puede mover mi dinero?</summary><p>No. Por MCP solo puede leer y crear borradores. No hay herramienta para aprobar, borrar ni mover saldos: cada movimiento real lo apruebas tú desde la interfaz.</p></details>
+          <details><summary>¿SQLite o PostgreSQL?</summary><p>SQLite es el modo por defecto y basta para uso personal. PostgreSQL 14 o superior es lo recomendado para varios usuarios o mucha carga; la versión 0.3.0 se validó contra PostgreSQL 18.6.</p></details>
+          <details><summary>¿Puedo usarlo desde otra PC o un NAS?</summary><p>Sí, detrás de un proxy inverso con HTTPS o de una VPN privada, con <code>DJANGO_DEBUG=0</code> y tu dominio en <code>DJANGO_ALLOWED_HOSTS</code>. <code>runserver</code> es solo para pruebas en tu equipo. <a href="https://github.com/kerwilgil/moneta-lite/blob/main/INSTALL.md">INSTALL.md</a> incluye pasos para QNAP.</p></details>
+          <details><summary>¿En qué idiomas está?</summary><p>En español de Panamá, español e inglés, con tema claro, oscuro o automático. El idioma se cambia desde la propia interfaz, y el centro de ayuda en <code>/ayuda/</code> también es bilingüe.</p></details>
+          <details><summary>¿Cómo actualizo desde la versión 0.3.0?</summary><p>Respalda la base y la configuración, instala la 0.3.1 en una carpeta nueva con tus mismas variables <code>DB_*</code> y <code>DJANGO_SECRET_KEY</code>, y ejecuta <code>python manage.py migrate</code>. Los pasos están en las <a href="https://github.com/kerwilgil/moneta-lite/releases/tag/v0.3.1">notas de la versión</a>.</p></details>
+          <details><summary>¿Qué es Moneta Pro?</summary><p>La edición de pago, con pagos recurrentes automáticos, catálogo completo de suscripciones, libro contable, ingreso neto y exportaciones avanzadas. Moneta Lite es completamente funcional por sí sola.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="cta">
+          <p class="kicker">Tu dinero, tus reglas</p>
+          <h2>Empieza a llevar tus finanzas en tu propio equipo</h2>
+          <p class="sub">Gratis y de código abierto. Sin cuentas en la nube ni suscripciones.</p>
+          <div class="actions center">
+            <a class="btn primary" href="https://github.com/kerwilgil/moneta-lite/archive/refs/tags/v0.3.1.zip">Descargar la versión 0.3.1 <span aria-hidden="true">→</span></a>
+            <a class="btn" href="https://github.com/kerwilgil/moneta-lite/blob/main/QUICKSTART.md">Guía rápida</a>
+            <a class="btn" href="https://github.com/kerwilgil/moneta-lite">Ver el código</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="#"><img src="assets/moneta-icon.png" alt="" width="28" height="28"><span>Moneta <em>Lite</em></span></a>
+          <p>Finanzas personales self-hosted, con aprobación humana para todo lo que entra de fuera.</p>
+          <p class="mono">MIT · Self-hosted · Kerwil Gil</p>
+        </div>
+        <div>
+          <h4>Producto</h4>
+          <ul>
+            <li><a href="#recorrido">Recorrido</a></li>
+            <li><a href="#aprobacion">IA y MCP</a></li>
+            <li><a href="#empezar">Cómo empezar</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Documentación</h4>
+          <ul>
+            <li><a href="https://github.com/kerwilgil/moneta-lite/blob/main/INSTALL.md">Instalación</a></li>
+            <li><a href="https://github.com/kerwilgil/moneta-lite/tree/main/docs/user-guide">Guía de usuario</a></li>
+            <li><a href="https://github.com/kerwilgil/moneta-lite/blob/main/docs/mcp.md">Moneta MCP</a></li>
+            <li><a href="https://github.com/kerwilgil/moneta-lite/blob/main/docs/postgresql.md">PostgreSQL</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Proyecto</h4>
+          <ul>
+            <li><a href="https://github.com/kerwilgil/moneta-lite">Repositorio</a></li>
+            <li><a href="https://github.com/kerwilgil/moneta-lite/releases/tag/v0.3.1">Versión 0.3.1</a></li>
+            <li><a href="https://github.com/kerwilgil/moneta-lite/blob/main/CHANGELOG.md">Cambios</a></li>
+            <li><a href="https://github.com/kerwilgil/moneta-lite/blob/main/SECURITY.md">Seguridad</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <p>© 2026 Kerwil Gil. Código bajo licencia <a href="https://github.com/kerwilgil/moneta-lite/blob/main/LICENSE">MIT</a>.</p>
+        <p>Las capturas usan datos de demostración ficticios.</p>
+      </div>
+    </div>
+    <p class="wordmark" aria-hidden="true">moneta</p>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+      function show(tab, focus) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (focus) tab.focus();
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { show(t); });
+        t.addEventListener('keydown', function (e) {
+          var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) show(tabs[(i + d + tabs.length) % tabs.length], true);
+        });
+      });
+      show(tabs[0]);
+    })();
+  </script>
+</body>
+</html>
