@@ -29,7 +29,9 @@ config/urls.py
 config/wsgi.py
 docs/.nojekyll
 docs/assets/moneta-icon.png
+docs/assets/og.png
 docs/audit-v0.3.0.md
+docs/googlee04fe6b766587145.html
 docs/import-queue.md
 docs/index.html
 docs/landing.css
